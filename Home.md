@@ -30,6 +30,8 @@ Draw.io Desktop| Piirto-ohjelma | `https://github.com/jgraph/drawio-desktop/rele
 Microsoft Visual Studio Community | Koodaustyökalu | `https://visualstudio.microsoft.com/vs/community/`
 Microsoft Visual Studio Code | Koodaustyökalu | `https://code.visualstudio.com/`
 GitHub Desktop | Työpöytäsovellus versionhallintaan | `https://desktop.github.com/`
+Git | versionhallinta työkalu | `https://git-scm.com/`
+
 
 
 
