@@ -4,4 +4,30 @@ Alkuperäisenä ajatuksena on ollut luoda perus C-kieltä joustavampi, mutta C++
 
 Kielellä voi luoda konsolisovelluksia (console application) ja graafisen käyttöliittymän omaavia ohjelmia. Windows-ekosysteemissä käytetään kahta eri työvälinettä Windows Forms perinteisiin toimistosovelluksiin Windows-alustalle ja Windows Presentation Foundation (WPF).
 
-C# on oliokieli (Object Oriented Programming, OOP)
+C# on oliokieli (Object Oriented Programming, OOP). Siinä kaikki ohjelmointi tehdään luokkien (class) avulla. Ne ovat myöhemmin muodostettavien olioiden malleja. Olioilla on ominaisuuksia (property) ja metodeja (method). Esim. voimme määritellä luokan ihmiselle ja määritellä, että hänellä on ominaisuuksia, kuten
+* ikä
+* pituus
+* paino
+* silmien väri
+
+Terminologisesti luokassa ominaisuuksia kutsutaan kentiksi (field) ja vasta luokasta johdetusta (instantiated) oliossa niitä kutsutaan ominaisuuksiksi. Luokkaan voidaan määritellä funktioita, joita olio-ohjelmoinnissa kutsutaan metodeiksi (method). Metodien avulla olio tekee jotain: suorittaa laskutoimituksen, tallentaa tietoja tiedostoon tms. 
+
+Kun luokkaan tai ylipäätänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo (set value).
+
+## Yksinkertaiset tietotyypit
+
+| Englanti | Suomi | Käyttötarkoitus
+| ----| ----| ----|
+int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim. 5
+long | Kokonaisluku 64 bittiä, mukana etumerkki |
+char | kirjain | Yksittäinen merkki esim. "k", huomaa kirjoitusasun lainausmerkit
+string | merkkijono | Useammasta kirjaimesta koostuva teksti,  esim. "Mika" voidaan käyttää myös puolilainaus merkkejä tarvittaessa, esim. `Mika "Kyylä" Vainio` suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Mika´s favourite language is Python"
+bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
+decimal | desimaaliluku | suuri numeerinen tarkkuus max 29 numeroa
+float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
+double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
+
+> :bulb: Kokonaislukuja on useita. Jos haluaa pelkästää positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi lisätä vielä n-kirjaimen (native), jolloin saadaa käyttöjärjestelmän maksimi.
+
+
+[C# tietotyypeistä](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types)
