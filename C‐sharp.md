@@ -35,3 +35,19 @@ double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 ## Rakenteelliset tietotyypit
 
 Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type). Tärkein rakenteellinen tietotyyppi on olio. Niiden lisäksi **vektorit** (array) mahdollistavat useamman arvon tallentamisen samaan muuttujaan. Toisin kuin useimmissa tulkkia käyttävissä kielissä, vektorin kaikkien **alkioiden** (element) on oltava samaa tietotyyppiä. C# on erittäin vahvasti oliokieli, jossa vektorit luodaan samalla `new`-komennolla kuin oliotkin.
+
+`// Declare an array of course names and scores
+string[] kurssit;
+int[] arvosanat;
+
+// Initialize the arrays, necessary for compiler memory allocation 
+kurssit = new string[3] {"ohjelmointi", "ohjelmistokehittäjänä toimiminen", "kyberturvallisuus"};
+arvosanat = new int[3] {5, 5, 4};
+
+// Write element values to the console
+Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[0];
+
+// Change the value of an array
+arvosanat[2] = 5;`
+
+
