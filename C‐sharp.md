@@ -31,3 +31,7 @@ double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
 
 
 [C# tietotyypeistä](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types)
+
+## Rakenteelliset tietotyypit
+
+Yksinkertaisia tietotyyppejä käytettäessä muuttujaan saattoi tallentaa yhden arvon kerrallaan. Usein kuitenkin haluttaisiin sijoittaa muuttujaan useampia arvoja. Tällöin puhutaan rakenteellisista tietotyypeistä (structured data type). Tärkein rakenteellinen tietotyyppi on olio. Niiden lisäksi **vektorit** (array) mahdollistavat useamman arvon tallentamisen samaan muuttujaan. Toisin kuin useimmissa tulkkia käyttävissä kielissä, vektorin kaikkien **alkioiden** (element) on oltava samaa tietotyyppiä. C# on erittäin vahvasti oliokieli, jossa vektorit luodaan samalla `new`-komennolla kuin oliotkin.
