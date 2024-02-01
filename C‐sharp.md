@@ -51,3 +51,60 @@ Console.WriteLine("Jonnen " + kurssit[0] + "-kurssin arvosana oli " + arvosanat[
 arvosanat[2] = 5;`
 
 
+Edellisessä esimerkissä käytettiin kahta yksiulotteista vektoria. Vektorissa voi olla useampia ulottuvuuksia. 2-ulotteinen (2 dimensional,2D) vektori muodostaa **taulukon**. Seuraavassa esimerkissä on esimerkki kahden rivin (row) ja kolmen sarakkeen (column) taulukosta (table).
+
+`
+// Define and initialize 2d array with 2 rows and 3 columns
+int[,] taulukko = new int[2,3] {{1, 3, 5}, {2,4, 6}};
+Console.WriteLine("2 rivin kolmannen sarakkeen arvo on " + taulukko{1,2]);
+`
+
+Huomaa, että vektorissa indeksit alkavat aina `0`:sta. Ensimmäinen rivi on siis rivi 0.
+
+Kääntäjästä johtuen vektoreiden koko määritellään etukäteen, jotta tiedetään kuinka paljon muistia vektoria varten pitää varata.
+Joskus halutaan käyttää muissa kielissä suosittuja listoja (**list**). Listat vaativat lisäkirjaston lataamisen ohjelman alkuu:`using System.Collections.Generic;`. Tämä kirjasto tulee yleensä sovelluksen runkoon automaattisesti Visual Studiota käytettäessä. Kirjasto mahdollistaa yleisempien rakenteelisten tietotyyppien muodostamisen.
+
+Listaa käytettäesäs voi määritellä jäsenten määrän tai antaa sen määräytyä tarpeen mukaan. Jos jäsenten määrän asettaa alun perin liian pieneksi, kääntäjä osaa kuitenkin kasvattaa listan kokoa automaattisesti. Listaan voidaan lisätä ja siitä pistaa jäseniä `List` -luokan metodien avulla:
+
+`// Define and intialize and empty list with 3 items
+List<string> kurssiLista = new List<string>(3);
+
+// Add values to the list
+kurssiLista.Add("Sovelluksen toteuttaminen komponenttikirjastolla");
+kurssiLista.Add("Sulautetutun järjestelmän toteuttaminen");
+kurssiLista.Add("Työpaikkaohjaajaksi valmentautuminen");
+
+// Remove values from the list
+kurssiLista.Remove("Työpaikkaohjaajaksi valmentautuminen");
+kurssiLista.RemoveAt(1);`
+
+Toinen merkittävä perinteinen tietorakenne (data structure) on **pino** (stack). Sen ideana on se, että viimeksi pinoon lisätty arvo saadaan sieltä ensimmäisen ulos. Tämä on ns. LIFO -rakenne (Last In, First Out). Seuraavassa esimerkissä rakennetaan pino:
+
+`// Create a stack for a sandwich
+
+Stack<string> sampyla = new Stack<string>();
+
+// Add ingredients
+sampyla.Push("Ruissämpylä");
+sampyla.Push("Voita");
+sampyla.Push("Kinkkuviipale");
+sampyla.Push("Juustosiivu");
+sampyla.Push("Suolakurkkua");
+sampyla.Push("Sipulia");
+
+// Check what's been added last
+Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());
+
+// Does it contain onion which makes me feel sick
+Console.WriteLine("Sisältää sipulia? " + sampyla.Contains("Sipulia"));
+
+// Remove the topmost ingredient ie. onion
+sampyla.pop();
+
+// What's now the topmost item?
+Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());`
+
+
+
+
+
