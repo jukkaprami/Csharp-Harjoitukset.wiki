@@ -99,7 +99,7 @@ Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());
 Console.WriteLine("Sisältää sipulia? " + sampyla.Contains("Sipulia"));
 
 // Remove the topmost ingredient ie. onion
-sampyla.pop();
+sampyla.Pop();
 
 // What's now the topmost item?
 Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());`
