@@ -104,6 +104,59 @@ sampyla.pop();
 // What's now the topmost item?
 Console.WriteLine("Päälimmäisenä on " + sampyla.Peek());`
 
+Silloin, kun halutaan säilyttää alkuperäinen järjestys,käytetään **jonoa** (queque), joka puolestaan on FIFO-rakenne (First in, First out).
+
+`
+// Define a new queue
+Queue<string> ruokajono = new Queue<string>();
+
+// Students are rushing to dining room
+ruokajono.Enqueue("Jonne");
+ruokajono.Enqueue("Assi");
+ruokajono.Enqueue("Jakke");
+
+// First who is being served is
+Console.WriteLine("Ja nyt ruokaa saa " + ruokajono.Dequeue());
+
+// Is Jonne still in the queue
+Console.WriteLine("Jonne on jonossa? " + ruokajono.Contains("Jonne"));
+`
+
+**Avain-arvo-parit** (key-value-pair) eli **sanakirjat** (dictionary) on tärkeä osa sovelluskehitystä. Seuraavassa esimerkissä on sanakirja, joka yhdistää kokonaisluvun sitä vastaavan arvioon mielipiteestä:
+
+`
+Dictionary<int, string> mielipide = new Dictionary<int, string>(){
+  {0, "Täysin eri mieltä"},
+  {1, "En ota kantaa"},
+  {2, "Täysin samaa mieltä"}
+};
+
+Console.WriteLine("Valintasi 1 tarkoitti: " + mielipide[1])
+`
+
+**Hajautustaulu** (Hashtable) on toinen ratkaisu sanakirjojen rakentamiseen. Lisäksi käytettävänämme on muitakin rakenteelisia tietotyyppejä, joihin tutustumme tarkemmin myöhemmässä vaiheessa kurssia.
+
+## Luokka
+
+Luokat ovat myös rakenteelisia tietotyyppejä, mutta käsittelemme ne erikseen, koska koko ohjelmointiajattelu C# -ympäristössä perustuss luokkiin ja niiden perusteella luotuihin olioihin. Luokkiin liittyviä metodeja käsitellään erillisellä Wiki -sivulla. Tässä yhteydessä tutustutaan kuitenkin uusien olioiden luonnissa tarvittavaan **olionmuodostimeen** (constructor), joka on osittain jo tullut esille aiemmissa esimerkeissä.
+
+## Muuttujat
+
+Ohjelmistossa olioiden ominaisuudet ja joissain tilanteissa myös muita tietoja tallennetaan muuttujiin. Yksinkertaisemmissa tulkkeihin perustuvissa ohjelmistokielissä muuttuja luodaan **sijoituslauseessa** määrittelemällä muuttujan nimi ja antamalla sille arvo. Esimerkiksi **Python** -kielessä muuttuja voitaisiin luoda seuraavasti. `sukunimi = "Keckelberg"`. Muuttujan tietotyyppi määrittyy sille annettavan arvon perustella. Sitä ei erikseen määritellä ja arvo on pakollinen. Kääntäjää käyttävissä kielissä muuttujan tietotyyppi on erikseen määriteltävä, eikä muuttujalle välttämättä heti anneta arvoa. C# -kielessä voidaan ensin **esitellä** (declare variable) ja antaa sille arvo (assign value) vasta myöhemmin.
+
+`// Declare variables
+string sukunimi;
+int ika;
+
+// Assign values
+sukunimi = "Jäynä";
+ika = 32;`
+
+## Näkyvyys
+
+Muuttujaaa voidaan käyttää sen **näkyvyysalueella** (scope). Näkyvyyttä säädellään pääasiassa lohkorakenteen perusteella (variable scope) sekä erilaisten saantimääreiden (access modifier) avulla. Lisäksi käytettävissä ovat nimiavaruudet (name space) joiden avulla muttujia voidaan suojata tahattomalta ylikirjoittamiselta. Seuraavassa esimerkissä on tärkeimmät lohkomääritykset ja saantimääreet.
+
+
 
 
 
