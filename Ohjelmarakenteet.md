@@ -15,15 +15,3 @@ Toistorakenteita kutsutaan yleisesti silmukoiksi (loop). Silmukat voi olla joko 
 
 Silmukan sisällä olevaa ohjelma koodia toistetaan, kunnes ehto täyttyy. Ehdon täyttymisen tutkitaan silmukan sisällä olevan koodin suorittamista. Koodia ei siis välttämättä suoriteta lainkaan. Tämä on ns. aluehtoinen silmukka.
 
-`
-int counter = 10;
-while (counter >= 0) 
-{
-    Console.WriteLine(counter);
-    counter--;
-}
-Console.WriteLine("And lift off, engines started")
-`
-
-
-
